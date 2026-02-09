@@ -12,7 +12,7 @@ By leveraging the source map mechanism of the build tool, you can trace the Java
 
 ### Vite
 
-```
+```JavaScript
 import path from 'node:path';
 import {URL} from 'url';
 import {exec} from 'child_process';
