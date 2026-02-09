@@ -1,0 +1,25 @@
+#btn-vscode {
+    width: 100%;
+    color: green;
+}
+
+#btn-intelliJ-idea {
+    width: 100%;
+    color: purple;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  background: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.icon-btn:hover {
+  background: #f5f5f5;
+}

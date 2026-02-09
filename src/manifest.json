@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Source Tracker",
+  "version": "1.0",
+  "description": "quickly locate the source code by opening ide",
+  "devtools_page": "devtools/devtools.html",
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "icons": {
+      "16": "assets/icons/favicon.svg",
+      "32": "assets/icons/favicon.svg",
+      "48": "assets/icons/favicon.svg",
+      "128": "assets/icons/favicon.svg"
+  }
+}
